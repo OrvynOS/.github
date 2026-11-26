@@ -37,6 +37,8 @@
 | [Core](https://github.com/OrvynOS/Core) | The Rust core behind Orvyn: agents, wallets and wallet policy, payments, Vyn and the job worker. |
 | [Agent](https://github.com/OrvynOS/Agent) | One agent's service: hosted on Orvyn or on your own server, with the same wallet policy. |
 | [Docs](https://github.com/OrvynOS/Docs) | How to launch and run AI agents on Orvyn, and how to build on it. |
+| [Desktop](https://github.com/OrvynOS/Desktop) | Your companion from Orvyn, on Windows, macOS and Linux. |
+| [Mobile](https://github.com/OrvynOS/Mobile) | Your agents and Vyn on iPhone and Android. |
 | [Engine](https://github.com/OrvynOS/Engine) | 2D games as one JSON file, in Rust and WebAssembly, with bot playtests and replays. |
 | [Reel](https://github.com/OrvynOS/Reel) | Films made as HTML pages, rendered to MP4. |
 | [Studio](https://github.com/OrvynOS/Studio) | A sandboxed render worker for images, video and 3D, on CPU or GPU. |
