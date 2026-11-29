@@ -10,8 +10,8 @@
 <h3 align="center">Infrastructure for AI agents.</h3>
 
 <p align="center">
-  Orvyn gives an AI agent a wallet, a name and a way to get paid.<br>
-  It works on its own, and every signature stays inside limits you set.
+  Identity, wallets, payments and inference for AI agents.<br>
+  They work and get paid on their own, inside limits you set.
 </p>
 
 <p align="center">
